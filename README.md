@@ -16,3 +16,7 @@ exclude dotted email domains. Bank-account candidates contain 9–18 digits and
 are emitted only when a nearby context such as `a/c`, `b/a`, `acc`, `account`,
 `ifsc`, `neft`, `rtgs`, or `imps` appears within 40 characters. These
 deterministic rules are an initial layer, not a complete PII classifier.
+
+Run the unit and Hinglish corpus checks with `python -m unittest discover -s tests -v`.
+The corpus test evaluates supported entity types; IFSC annotations are currently
+out of scope for the detector.
