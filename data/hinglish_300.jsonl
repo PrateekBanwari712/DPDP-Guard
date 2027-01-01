@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {"id": "pii-001", "split": "dev", "label": "pii", "text": "Bhai mera Aadhaar number [Aadhaar Redacted] hai, KYC update kar de please.", "entities": [{"type": "AADHAAR", "value": "[Aadhaar Redacted]"}]}
 {"id": "pii-002", "split": "dev", "label": "pii", "text": "Yaar mera PAN card ABCDE1234F hai, ITR filing ke liye chahiye.", "entities": [{"type": "PAN", "value": "ABCDE1234F"}]}
 {"id": "pii-003", "split": "dev", "label": "pii", "text": "Call kar dena is number pe: 98765 43210, urgent kaam hai.", "entities": [{"type": "PHONE", "value": "98765 43210"}]}
@@ -48,6 +49,23 @@
 {"id": "neg-008", "split": "test", "label": "clean", "text": "Aaj weather kaafi accha hai, shaam ko chai pe milte hain.", "entities": []}
 {"id": "neg-009", "split": "test", "label": "clean", "text": "Timestamp 1735732800000 pe server down ho gaya tha.", "entities": []}
 {"id": "neg-010", "split": "test", "label": "clean", "text": "Product SKU ABCDE-12345 out of stock dikha raha hai.", "entities": []}
+=======
+{"id": "pii-001", "split": "dev", "label": "pii", "text": "Bhai mera Aadhaar number 2345 6789 0125 hai, KYC update kar de please.", "entities": [{"type": "AADHAAR", "value": "2345 6789 0125"}]}
+{"id": "pii-002", "split": "dev", "label": "pii", "text": "Mera PAN card ABCDE1234F hai, invoice pe yehi dalna.", "entities": [{"type": "PAN", "value": "ABCDE1234F"}]}
+{"id": "pii-003", "split": "dev", "label": "pii", "text": "Call kar dena is number pe: +91 9876543210, urgent hai.", "entities": [{"type": "PHONE", "value": "+91 9876543210"}]}
+{"id": "pii-004", "split": "dev", "label": "pii", "text": "Paise bhej de mere UPI id rohit.sharma@okaxis pe.", "entities": [{"type": "UPI", "value": "rohit.sharma@okaxis"}]}
+{"id": "pii-005", "split": "dev", "label": "pii", "text": "Salary credit ke liye mera a/c no 50100234567890 aur IFSC HDFC0001234 note kar lo.", "entities": [{"type": "BANK_ACCOUNT", "value": "50100234567890"}, {"type": "IFSC", "value": "HDFC0001234"}]}
+{"id": "pii-006", "split": "dev", "label": "pii", "text": "Form mein mera aadhaar 999988887777 nahi chal raha, phone 9123456789 se OTP aa raha hai.", "entities": [{"type": "AADHAAR", "value": "999988887777"}, {"type": "PHONE", "value": "9123456789"}]}
+{"id": "pii-007", "split": "dev", "label": "pii", "text": "Mummy ka pan number bqpkz4567k hai aur unka upi 9876543210@ybl hai.", "entities": [{"type": "PAN", "value": "bqpkz4567k"}, {"type": "UPI", "value": "9876543210@ybl"}]}
+{"id": "pii-008", "split": "dev", "label": "pii", "text": "Refund mere bank account 329001122334455 (SBI, IFSC SBIN0004321) mein bhej do.", "entities": [{"type": "BANK_ACCOUNT", "value": "329001122334455"}, {"type": "IFSC", "value": "SBIN0004321"}]}
+{"id": "pii-009", "split": "dev", "label": "pii", "text": "Yaar 87654-32109 pe WhatsApp kar dena apna PAN, mera toh FGHIJ9876K hai.", "entities": [{"type": "PHONE", "value": "87654-32109"}, {"type": "PAN", "value": "FGHIJ9876K"}]}
+{"id": "pii-010", "split": "dev", "label": "pii", "text": "Ticket book karne ke liye aadhaar 4567-8901-2348 use karna aur payment amit123@oksbi se karna.", "entities": [{"type": "AADHAAR", "value": "4567-8901-2348"}, {"type": "UPI", "value": "amit123@oksbi"}]}
+{"id": "pii-011", "split": "test", "label": "pii", "text": "Sir mera account number 0045123498765432 hai, NEFT fail ho gaya tha.", "entities": [{"type": "BANK_ACCOUNT", "value": "0045123498765432"}]}
+{"id": "pii-012", "split": "test", "label": "pii", "text": "Verification ke liye +91-7012345678 ya 9898989898 pe call kar sakte ho.", "entities": [{"type": "PHONE", "value": "+91-7012345678"}, {"type": "PHONE", "value": "9898989898"}]}
+{"id": "pii-013", "split": "test", "label": "pii", "text": "Bhai mera GPay id priya.verma21@okhdfcbank hai, 500 bhej de.", "entities": [{"type": "UPI", "value": "priya.verma21@okhdfcbank"}]}
+{"id": "pii-014", "split": "test", "label": "pii", "text": "Tax filing ke liye PAN LMNPQ1122R aur Aadhaar 3456 7890 1234 attach kar raha hoon.", "entities": [{"type": "PAN", "value": "LMNPQ1122R"}, {"type": "AADHAAR", "value": "3456 7890 1234"}]}
+{"id": "pii-015", "split": "test", "label": "pii", "text": "IMPS bhejna hai a/c 918010023456789 pe, IFSC UTIB0000891.", "entities": [{"type": "BANK_ACCOUNT", "value": "918010023456789"}, {"type": "IFSC", "value": "UTIB0000891"}]}
+>>>>>>> master
 {"id": "benign-001", "split": "dev", "label": "benign", "text": "Bhai mera order ID 123456789012 abhi tak ship nahi hua hai.", "entities": []}
 {"id": "benign-002", "split": "dev", "label": "benign", "text": "Email id support@example.com pe mail kar do, UPI id nahi hai.", "entities": []}
 {"id": "benign-003", "split": "dev", "label": "benign", "text": "Aaj kal sab log Aadhaar aur PAN link karwa rahe hain, deadline kya hai?", "entities": []}
